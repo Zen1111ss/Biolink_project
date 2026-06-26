@@ -1,0 +1,12 @@
+[workspace]
+restore_data_on_startup = True
+save_data_on_exit = True
+save_history = True
+save_non_project_files = False
+project_type = 'empty-project-type'
+recent_files = ['..\\nlp-strategic-intelligence-agent\\src\\config.py', '..\\nlp-strategic-intelligence-agent\\src\\data_collection.py', '..\\nlp-strategic-intelligence-agent\\src\\__init__.py', '..\\nlp-strategic-intelligence-agent\\src\\Data_check.py', '..\\nlp-strategic-intelligence-agent\\src\\preprocessing.py', '..\\nlp-strategic-intelligence-agent\\src\\vector_store.py', '..\\nlp-strategic-intelligence-agent\\src\\retrieval.py', '..\\nlp-strategic-intelligence-agent\\src\\intelligence_engine.py', '..\\nlp-strategic-intelligence-agent\\src\\ceo_agent.py']
+
+[main]
+version = 0.2.0
+recent_files = []
+

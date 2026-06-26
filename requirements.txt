@@ -1,0 +1,23 @@
+# --- Core RAG Framework ---
+langchain==0.3.0 ^
+langchain-core==0.3.0 ^
+langchain-community==0.3.0 ^
+langchain-ollama==0.2.0 ^
+langchain-chroma==0.1.4 ^
+chromadb==0.5.5 ^
+sentence-transformers ^
+pyyaml
+
+# --- Models & Embeddings ---
+huggingface-hub
+sentence-transformers>=3.0.0
+langchain-huggingface          # Recommended way to use HF embeddings in 2025
+
+# --- Document Processing ---
+pypdf                          # For reading medical PDFs
+unstructured[pdf]              # For complex medical tables/layouts
+pyyaml                         # For our external prompt files
+
+# --- UI & Utilities ---
+streamlit                      # For the dashboard
+python-dotenv                  # For environment variables
